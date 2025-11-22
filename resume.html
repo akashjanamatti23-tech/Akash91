@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Premium Portfolio - AKASH JANAMATTI</title>
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --accent:#00e0a3; --muted:#94a3b8; --glass:rgba(255,255,255,0.03);
+      --maxw:1000px; --radius:16px;
+    }
+    html,body{height:100%;}
+    body{
+      margin:0; padding:48px 20px; background:linear-gradient(180deg,#081226 0%, #0b1926 100%); font-family:Inter, Poppins, system-ui, -apple-system, 'Segoe UI', Roboto; color:#e6eef6;
+      -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+    }
+    .wrap{max-width:var(--maxw); margin:0 auto;}
+
+    .card{
+      display:grid; grid-template-columns:360px 1fr; gap:32px; background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border-radius:var(--radius); padding:28px; box-shadow:0 12px 50px rgba(2,6,23,0.65); border:1px solid rgba(255,255,255,0.04);
+    }
+
+    .left{
+      padding:18px; background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent); border-radius:12px; display:flex; flex-direction:column; gap:18px; align-items:flex-start;
+    }
+    .avatar{width:100%; height:220px; border-radius:12px; background:linear-gradient(135deg,var(--accent), #4d7cff); display:flex; align-items:center; justify-content:center; font-weight:700; font-size:28px;}
+    .name{font-size:20px; font-weight:700; color:#fff;}
+    .role{color:var(--muted); font-size:13px;}
+    .meta{font-size:13px; color:var(--muted); line-height:1.6}
+
+    .section-title{font-weight:700; color:#dffcf0; margin:8px 0 6px; font-size:13px;}
+    .pill{display:inline-block; background:var(--glass); padding:6px 10px; border-radius:999px; font-size:13px; color:var(--muted); margin:6px 6px 0 0;}
+
+    .right{padding:6px 4px;}
+    h1.head{margin:0; font-size:30px; letter-spacing:-0.5px}
+    p.lead{color:var(--muted); margin-top:8px;}
+
+    .grid{display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:18px}
+    .card-block{background:rgba(255,255,255,0.02); padding:14px; border-radius:12px; border:1px solid rgba(255,255,255,0.03)}
+    .card-block h3{margin:0 0 6px 0; font-size:15px}
+    ul.clean{margin:8px 0 0 18px; color:#dfeaf3}
+
+    .actions{display:flex; gap:12px; margin-top:20px}
+    .btn-primary{background:linear-gradient(90deg,var(--accent), #4d7cff); color:#021018; padding:10px 16px; border-radius:10px; text-decoration:none; font-weight:700; box-shadow:0 8px 30px rgba(3,16,26,0.45);}
+    .btn-ghost{background:transparent; border:1px solid rgba(255,255,255,0.06); color:var(--muted); padding:10px 14px; border-radius:10px; text-decoration:none;}
+
+    /* responsive */
+    @media (max-width:880px){
+      .card{grid-template-columns:1fr;}
+      .grid{grid-template-columns:1fr}
+      .avatar{height:160px}
+    }
+
+    /* subtle animations */
+    .card{transform-origin:center; animation:pop .5s ease both}
+    @keyframes pop{from{opacity:0; transform:translateY(18px) scale(.995)} to{opacity:1; transform:none}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+
+      <div class="left">
+        <div class="avatar">AK</div>
+        <div class="name">Akash Janamatti</div>
+        <div class="role">B.E. Computer Science Engineering • AI Enthusiast</div>
+        <div class="meta">Belgaum, Karnataka • 9108036791<br><a href="mailto:akashjanamatti23@gmail.com" style="color:var(--accent); text-decoration:none">akashjanamatti23@gmail.com</a></div>
+
+        <div>
+          <div class="section-title">Skills</div>
+          <div>
+            <span class="pill">Java</span><span class="pill">Python</span><span class="pill">DSA</span><span class="pill">AI Tools</span><span class="pill">Communication</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="section-title">Contact & Links</div>
+          <div class="meta">LinkedIn: <a href="https://www.linkedin.com/in/akash-janamatti-1733832a1/" style="color:var(--accent); text-decoration:none">linkedin.com/in/akash-janamatti</a></div>
+        </div>
+
+        <div style="margin-top:auto; width:100%">
+          <div class="section-title">Quick Actions</div>
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <a class="btn-primary" href="akash_resume.pdf" download>⬇ Download PDF</a>
+            <a class="btn-ghost" href="index.html">⬅ Back to Homepage</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="right">
+        <h1 class="head">Career Objective</h1>
+        <p class="lead">Motivated and curious Computer Science Engineering student interested in AI technologies. Eager to begin a professional career, apply Python and AI knowledge, and grow as a technology professional.</p>
+
+        <div class="grid">
+          <div class="card-block">
+            <h3>Education</h3>
+            <ul class="clean">
+              <li><strong>B.E. Computer Science Engineering</strong></li>
+              <li>Maratha Mandal Engineering College, Belgaum</li>
+              <li>VTU University — Pursuing (Expected 2027)</li>
+            </ul>
+          </div>
+
+          <div class="card-block">
+            <h3>Certifications & Workshops</h3>
+            <ul class="clean">
+              <li>Machine Learning with Python</li>
+              <li>Getting Started with Artificial Intelligence</li>
+            </ul>
+          </div>
+
+          <div class="card-block">
+            <h3>Projects</h3>
+            <ul class="clean">
+              <li>Online Quiz and Coding Platform</li>
+            </ul>
+          </div>
+
+          <div class="card-block">
+            <h3>Extracurricular</h3>
+            <ul class="clean">
+              <li>Attendee of AI workshops & webinars</li>
+            </ul>
+          </div>
+        </div>
+
+        <div style="margin-top:20px; color:var(--muted); font-size:13px">
+          <strong>Declaration</strong>
+          <p style="margin:8px 0 0 0; color:#cfece4">I hereby declare that the information above is true and correct to the best of my knowledge.</p>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>
